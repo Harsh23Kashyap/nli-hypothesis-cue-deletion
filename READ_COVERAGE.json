@@ -1,0 +1,9 @@
+{"paper": {"title": "Annotation Artifacts in Natural Language Inference Data", "version": "arXiv v2 (NAACL 2018, DOI 10.18653/v1/N18-2017)", "url": "https://arxiv.org/abs/1803.02324", "pdf_sha256": "5f1cd025cf44bcee49bdcc9e6fb91c93dc88801ca5ccce0e2540f729c044e308"},
+ "depth": "express",
+ "sections_read": ["Abstract", "1 Introduction", "2 Annotation Artifacts are Common", "3 Characteristics of Annotation Artifacts", "3.1 Lexical Choice", "3.2 Sentence Length", "4 Re-evaluating NLI Models", "5 Discussion", "Acknowledgments"],
+ "pages_total": 6, "pages_read": 5, "pages_skimmed": 1,
+ "figures_total": 1,
+ "figures_inspected": ["Figure 1: hypothesis length PMF by class in SNLI (fig/snli_length.png, viewed as image)", "Table 1: SNLI example", "Table 2: hypothesis-only fastText vs majority class", "Table 3: SNLI guideline example", "Table 4: top 5 PMI words per class", "Table 5: DAM, ESIM, DIIN on Full, Hard, Easy"],
+ "code": {"repo": "none released for the hypothesis-only classifier; reimplementation planned with fasttext 0.9.3 (MIT) or scikit-learn (BSD-3-Clause)", "commit": "", "license": "", "files_read": []},
+ "excluded": [{"path": "page 6 references", "reason": "bibliography only, skimmed"}, {"path": "Section 4 model retraining (DAM, ESIM, DIIN)", "reason": "GPU neural models outside the reproduced result; read but not reproduced"}],
+ "open_questions": ["fastText hyperparameters for SNLI are not given beyond word unigrams and bigrams; epochs, learning rate and dimension unstated", "The released Hard test sets are behind goo.gl short links; whether they still resolve was not checked", "Tokenization used for the length statistics in Section 3.2 is not stated"]}

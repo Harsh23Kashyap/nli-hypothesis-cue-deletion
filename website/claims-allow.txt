@@ -1,0 +1,1 @@
+# Structural numbers on the static pages (none expected; site figures are rendered from claims.json)

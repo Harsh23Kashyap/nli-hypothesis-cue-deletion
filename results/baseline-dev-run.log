@@ -1,0 +1,19 @@
+0 59.928
+{
+ "split": "validation",
+ "n_train": 549367,
+ "n_eval": 9842,
+ "majority_label": 0,
+ "majority_accuracy": 0.3382442592968909,
+ "hyp_only_unigram_bigram_accuracy": 0.6614509246088194,
+ "hyp_only_unigram_accuracy_seed1": 0.6257874415769152,
+ "discordant_fraction_bigram_vs_unigram": 0.20514123145702093,
+ "seconds_first_model_including_load": 43.0,
+ "seconds_total": 59.4
+}
+
+./environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+./environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+

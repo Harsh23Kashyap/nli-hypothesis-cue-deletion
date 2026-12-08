@@ -1,0 +1,353 @@
+{
+ "validator": "validate/validate_extension.py",
+ "run_dir": "results/extension/run-1",
+ "inputs": {
+  "results/extension/run-1/cohort_indices.npy": "95576f3a0623019b764b2b59f161e6271a80fb03e5753590d618200a90dcc72f",
+  "results/extension/run-1/extension.json": "d7f38a5923b2d8870cd8372ba31aa1f74c208ea8c15a2aad4dec8deeece78120",
+  "results/extension/run-1/pred_control_s0.npy": "b36e4b24c5c52bc51d9f4070330452be0321cf95a31fadb57be8f213a833d949",
+  "results/extension/run-1/pred_control_s1.npy": "53d402a4c53c517949514226540627fbb5a845a010f8c5f1947c5209bea2ddeb",
+  "results/extension/run-1/pred_control_s2.npy": "b45ebeba55be27816155da9c4553af4e6003bb61bac666d62cf4f12430326906",
+  "results/extension/run-1/pred_full.npy": "e8efefff69192d7d98b1a5e68a55391e5ecfcb921c932a17f0b4739767dda50a",
+  "results/extension/run-1/pred_pmi.npy": "1d9b8103e364e7804b0b0c76cf18fde3a5421be5b1ecad1f4104b2d327218054",
+  "results/extension/run-1/word_sets.json": "3ce3403f378742d6b42bfb3251a10dec4ecdd52af5a507c0658e6786ad688214",
+  "cache/datasets/snli-hf-cdb5c3d/train-00000-of-00001.parquet": "ef9a7b25d97390a62aeda7abe26aec8640600f50b818eaeb9107097d60ac6620",
+  "cache/datasets/snli-hf-cdb5c3d/test-00000-of-00001.parquet": "4696deda851c4d2385f26b58f2e13f9ed9f08ea7b42a3f4c2b97a9d08448878c"
+ },
+ "passed": true,
+ "checks": [
+  {
+   "name": "sha256 train-00000-of-00001.parquet matches SOURCES.md",
+   "ok": true,
+   "detail": "ef9a7b25d97390a62aeda7abe26aec8640600f50b818eaeb9107097d60ac6620"
+  },
+  {
+   "name": "sha256 test-00000-of-00001.parquet matches SOURCES.md",
+   "ok": true,
+   "detail": "4696deda851c4d2385f26b58f2e13f9ed9f08ea7b42a3f4c2b97a9d08448878c"
+  },
+  {
+   "name": "test rows with gold label",
+   "ok": true,
+   "detail": "9824 of expected 9824"
+  },
+  {
+   "name": "cohort indices follow the protocol rule",
+   "ok": true,
+   "detail": "8000 indices, sorted rng(0) permutation prefix of 8000"
+  },
+  {
+   "name": "cohort indices unique and in range",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "n_test",
+   "ok": true,
+   "detail": "record 8000, recomputed 8000"
+  },
+  {
+   "name": "n_train",
+   "ok": true,
+   "detail": "record 549367, recomputed 549367"
+  },
+  {
+   "name": "pred_full shape and label range",
+   "ok": true,
+   "detail": "shape (8000,)"
+  },
+  {
+   "name": "accuracy full",
+   "ok": true,
+   "detail": "recomputed 5229/8000 = 0.653625, record 0.653625"
+  },
+  {
+   "name": "pred_pmi shape and label range",
+   "ok": true,
+   "detail": "shape (8000,)"
+  },
+  {
+   "name": "accuracy pmi",
+   "ok": true,
+   "detail": "recomputed 4950/8000 = 0.61875, record 0.61875"
+  },
+  {
+   "name": "pred_control_s0 shape and label range",
+   "ok": true,
+   "detail": "shape (8000,)"
+  },
+  {
+   "name": "accuracy control_s0",
+   "ok": true,
+   "detail": "recomputed 5190/8000 = 0.64875, record 0.64875"
+  },
+  {
+   "name": "pred_control_s1 shape and label range",
+   "ok": true,
+   "detail": "shape (8000,)"
+  },
+  {
+   "name": "accuracy control_s1",
+   "ok": true,
+   "detail": "recomputed 5198/8000 = 0.64975, record 0.64975"
+  },
+  {
+   "name": "pred_control_s2 shape and label range",
+   "ok": true,
+   "detail": "shape (8000,)"
+  },
+  {
+   "name": "accuracy control_s2",
+   "ok": true,
+   "detail": "recomputed 5175/8000 = 0.646875, record 0.646875"
+  },
+  {
+   "name": "majority label and accuracy",
+   "ok": true,
+   "detail": "label 0, 2745/8000 = 0.343125"
+  },
+  {
+   "name": "PMI set recomputed from training split",
+   "ok": true,
+   "detail": "60 of 60 recomputed words in record set of 60"
+  },
+  {
+   "name": "n_pmi_words",
+   "ok": true,
+   "detail": "record 60, list 60"
+  },
+  {
+   "name": "full arm deletes nothing",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "control_s0 size, disjointness, df>=2",
+   "ok": true,
+   "detail": "60 words"
+  },
+  {
+   "name": "control_s0 frequency matched (mean abs sorted log-df gap < 0.25)",
+   "ok": true,
+   "detail": "gap 0.01801260822246986"
+  },
+  {
+   "name": "control_s1 size, disjointness, df>=2",
+   "ok": true,
+   "detail": "60 words"
+  },
+  {
+   "name": "control_s1 frequency matched (mean abs sorted log-df gap < 0.25)",
+   "ok": true,
+   "detail": "gap 0.019965543137449412"
+  },
+  {
+   "name": "control_s2 size, disjointness, df>=2",
+   "ok": true,
+   "detail": "60 words"
+  },
+  {
+   "name": "control_s2 frequency matched (mean abs sorted log-df gap < 0.25)",
+   "ok": true,
+   "detail": "gap 0.019740335827908226"
+  },
+  {
+   "name": "train_tokens_removed full",
+   "ok": true,
+   "detail": "recomputed 0.0, record 0.0"
+  },
+  {
+   "name": "train_tokens_removed pmi",
+   "ok": true,
+   "detail": "recomputed 0.039226594691612826, record 0.039226594691612826"
+  },
+  {
+   "name": "train_tokens_removed control_s0",
+   "ok": true,
+   "detail": "recomputed 0.03960699828401081, record 0.03960699828401082"
+  },
+  {
+   "name": "train_tokens_removed control_s1",
+   "ok": true,
+   "detail": "recomputed 0.040543072250985544, record 0.040543072250985523"
+  },
+  {
+   "name": "train_tokens_removed control_s2",
+   "ok": true,
+   "detail": "recomputed 0.0388644206016219, record 0.038864420601621874"
+  },
+  {
+   "name": "primary diff",
+   "ok": true,
+   "detail": "recomputed 0.03, record 0.03"
+  },
+  {
+   "name": "primary diff equals accuracy difference",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "McNemar counts",
+   "ok": true,
+   "detail": "recomputed 637, 397, 1034"
+  },
+  {
+   "name": "McNemar exact p",
+   "ok": true,
+   "detail": "recomputed 8.286957204741499e-14, record 8.286957204741499e-14"
+  },
+  {
+   "name": "primary 95% interval within 0.003 (independent bootstrap)",
+   "ok": true,
+   "detail": "recomputed [0.02175, 0.0375], record [0.02175, 0.0375]"
+  },
+  {
+   "name": "outcome label",
+   "ok": true,
+   "detail": "recomputed supported, record supported"
+  },
+  {
+   "name": "secondary control_s1 minus pmi",
+   "ok": true,
+   "detail": "recomputed 0.031 [0.022871875, 0.03875], record {'diff': 0.031, 'ci95': [0.022871875, 0.03875]}"
+  },
+  {
+   "name": "secondary control_s2 minus pmi",
+   "ok": true,
+   "detail": "recomputed 0.028125 [0.0205, 0.035875], record {'diff': 0.028125, 'ci95': [0.0205, 0.035875]}"
+  },
+  {
+   "name": "mechanism check counts and drops",
+   "ok": true,
+   "detail": "2203 with, 5797 without; drops 0.11438946890603723, 0.0046575815076763845"
+  }
+ ],
+ "corruption_tests": [
+  {
+   "name": "reorder pred_pmi rows",
+   "rejected": true,
+   "failed_checks": [
+    "accuracy pmi",
+    "primary diff",
+    "primary diff equals accuracy difference",
+    "McNemar counts",
+    "McNemar exact p",
+    "primary 95% interval within 0.003 (independent bootstrap)",
+    "secondary control_s1 minus pmi",
+    "secondary control_s2 minus pmi",
+    "mechanism check counts and drops"
+   ]
+  },
+  {
+   "name": "change pmi accuracy by one row in extension.json",
+   "rejected": true,
+   "failed_checks": [
+    "accuracy pmi",
+    "primary diff equals accuracy difference"
+   ]
+  },
+  {
+   "name": "change primary diff by 0.001",
+   "rejected": true,
+   "failed_checks": [
+    "primary diff"
+   ]
+  },
+  {
+   "name": "swap one cohort member for an excluded row",
+   "rejected": true,
+   "failed_checks": [
+    "cohort indices follow the protocol rule",
+    "accuracy full",
+    "accuracy pmi",
+    "accuracy control_s0",
+    "accuracy control_s1",
+    "accuracy control_s2"
+   ]
+  },
+  {
+   "name": "replace one PMI word",
+   "rejected": true,
+   "failed_checks": [
+    "PMI set recomputed from training split",
+    "control_s0 size, disjointness, df>=2",
+    "control_s0 frequency matched (mean abs sorted log-df gap < 0.25)",
+    "control_s1 size, disjointness, df>=2",
+    "control_s1 frequency matched (mean abs sorted log-df gap < 0.25)",
+    "control_s2 size, disjointness, df>=2",
+    "control_s2 frequency matched (mean abs sorted log-df gap < 0.25)",
+    "train_tokens_removed pmi",
+    "mechanism check counts and drops"
+   ]
+  },
+  {
+   "name": "flip one gold test label",
+   "rejected": true,
+   "failed_checks": [
+    "accuracy full",
+    "accuracy pmi",
+    "accuracy control_s0",
+    "accuracy control_s1",
+    "accuracy control_s2"
+   ]
+  },
+  {
+   "name": "flip one correct control_s0 prediction to a wrong label",
+   "rejected": true,
+   "failed_checks": [
+    "accuracy control_s0",
+    "primary diff",
+    "primary diff equals accuracy difference",
+    "McNemar counts",
+    "McNemar exact p"
+   ]
+  }
+ ],
+ "recomputed": {
+  "primary_endpoint": 0.03,
+  "primary_ci95": [
+   0.02175,
+   0.0375
+  ],
+  "mcnemar": [
+   637,
+   397,
+   8.286957204741499e-14
+  ],
+  "outcome": "supported",
+  "accuracy": {
+   "full": 0.653625,
+   "pmi": 0.61875,
+   "control_s0": 0.64875,
+   "control_s1": 0.64975,
+   "control_s2": 0.646875
+  },
+  "majority_accuracy": 0.343125,
+  "secondary": {
+   "control_s1_minus_pmi": {
+    "diff": 0.031,
+    "ci95": [
+     0.022871875,
+     0.03875
+    ]
+   },
+   "control_s2_minus_pmi": {
+    "diff": 0.028125,
+    "ci95": [
+     0.0205,
+     0.035875
+    ]
+   }
+  },
+  "mechanism": {
+   "with": 2203,
+   "without": 5797,
+   "drop_with": 0.11438946890603723,
+   "drop_without": 0.0046575815076763845
+  }
+ },
+ "not_checked": [
+  "exact control word draws (the protocol does not fix the random call sequence; size, disjointness, df floor and frequency closeness are checked instead)",
+  "model training (out of scope per PROTOCOL.md Validation scope)",
+  "a prediction changed from one wrong label to another wrong label leaves every accuracy-based metric unchanged, so no metric check can see it"
+ ]
+}

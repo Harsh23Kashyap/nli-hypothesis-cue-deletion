@@ -1,0 +1,5 @@
+{"arm": "full", "accuracy": 0.653625, "train_tokens_removed": 0.0, "seconds": 27.8}
+{"arm": "pmi", "accuracy": 0.61875, "train_tokens_removed": 0.039226594691612826, "seconds": 50.8}
+{"arm": "control_s0", "accuracy": 0.64875, "train_tokens_removed": 0.03960699828401082, "seconds": 72.4}
+{"arm": "control_s1", "accuracy": 0.64975, "train_tokens_removed": 0.040543072250985523, "seconds": 94.4}
+{"arm": "control_s2", "accuracy": 0.646875, "train_tokens_removed": 0.038864420601621874, "seconds": 117.0}

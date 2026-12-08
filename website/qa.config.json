@@ -1,0 +1,89 @@
+{
+ "base": "/",
+ "readySelector": "#app[data-ready]",
+ "retrySelector": "#retry",
+ "errorSelector": "#error",
+ "storageKeys": [
+  "annotation-artifacts-bench"
+ ],
+ "steps": [
+  {
+   "name": "choose a cue gained case",
+   "actions": [
+    {
+     "click": "[data-case='4']"
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#ev-kind",
+      "cue gained"
+     ]
+    },
+    {
+     "text": [
+      "#ev-compare",
+      "PMI deletion says neutral"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "compare with no deletion",
+   "actions": [
+    {
+     "select": [
+      "#compare",
+      "full"
+     ]
+    }
+   ],
+   "expect": [
+    {
+     "text": [
+      "#ev-compare",
+      "no deletion"
+     ]
+    }
+   ]
+  },
+  {
+   "name": "open evidence",
+   "actions": [
+    {
+     "click": "details:nth-of-type(2) summary"
+    }
+   ],
+   "expect": [
+    {
+     "visible": "details:nth-of-type(2) li"
+    }
+   ]
+  }
+ ],
+ "motion": {
+  "reducedExpect": [
+   {
+    "hidden": "#play"
+   }
+  ],
+  "play": "#play",
+  "pausedExpect": [
+   {
+    "text": [
+     "#playstate",
+     "paused"
+    ]
+   }
+  ]
+ },
+ "export": {
+  "trigger": "#export",
+  "checker": "python3 website/tools/check_export.py {file}"
+ },
+ "colorSchemes": [
+  "dark"
+ ],
+ "minTabStops": 8
+}

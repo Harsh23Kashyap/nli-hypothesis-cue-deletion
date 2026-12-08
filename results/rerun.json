@@ -1,0 +1,35 @@
+{
+ "label": "clean rerun",
+ "environment": "same locked environment (environment/.venv from uv.lock sha256 5bd92155..., Python 3.13.14), not rebuilt; python -B -s with PYTHONDONTWRITEBYTECODE=1, PYTHONNOUSERSITE=1, PYTHONPATH and PYTHONSTARTUP unset; no model or feature caches exist in the runner, the SNLI parquet files are read from the shared cache with hashes checked by the validator",
+ "commands": [
+  "cd ../../toolkit && python3 -m prt heavy -- python3 -B -c <prt.integrity.run_with_receipt wrapper> running ./environment/.venv/bin/python -B -s ./scripts/run_extension.py ./results/rerun/run-1 (receipt results/receipts/rerun-1.json.gz, exit 0, 118.3 s)"
+ ],
+ "original": "results/extension/run-1",
+ "rerun": "results/rerun/run-1",
+ "compared": [
+  "word_sets.json (all five arms)",
+  "cohort_indices.npy",
+  "pred_<arm>.npy for full, pmi, control_s0, control_s1, control_s2",
+  "extension.json accuracy.*",
+  "extension.json primary.* including outcome",
+  "extension.json secondary.*",
+  "extension.json majority.*",
+  "extension.json train_tokens_removed.*",
+  "extension.json mechanism_check.*",
+  "extension.json n_train, n_test, n_pmi_words"
+ ],
+ "excluded_fields": [
+  "extension.json seconds",
+  "progress.jsonl seconds"
+ ],
+ "tolerances": {
+  "word sets": "exact",
+  "cohort indices": "exact",
+  "accuracy per arm": 0.002,
+  "primary outcome label": "exact"
+ },
+ "result_detail": "every compared field is identical; 8,000 of 8,000 predictions match in each of the 5 arms; the only differing field is the wall time (136.6 s against 117.5 s inside the runner)",
+ "caveat": "existing __pycache__ folders in scripts/ and src/ were left in place; -B and PYTHONDONTWRITEBYTECODE stop new bytecode being written, not stale bytecode being read (Python checks it against the source timestamp)",
+ "matched": true,
+ "differences": []
+}

@@ -1,0 +1,26 @@
+0 137.17
+{
+ "name": "accuracy(control_s0) minus accuracy(pmi)",
+ "diff": 0.03,
+ "ci95": [
+  0.02175,
+  0.0375
+ ],
+ "mcnemar_control_only_correct": 637,
+ "mcnemar_pmi_only_correct": 397,
+ "mcnemar_p": 8.286957204741499e-14,
+ "discordant_pairs": 1034,
+ "outcome": "supported"
+}
+
+h/projects/nli-hypothesis-cue-deletion/environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+./environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+./environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+./environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+./environment/.venv/lib/python3.13/site-packages/sklearn/linear_model/_stochastic_gradient.py:738: ConvergenceWarning: Maximum number of iteration reached before convergence. Consider increasing max_iter to improve the fit.
+  warnings.warn(
+

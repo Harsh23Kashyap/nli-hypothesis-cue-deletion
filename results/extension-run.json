@@ -1,0 +1,21 @@
+{
+ "ran": true,
+ "command": "cd ../../toolkit && python3 -m prt heavy -- python3 -c <prt.integrity.run_with_receipt wrapper> running ./environment/.venv/bin/python ./scripts/run_extension.py ./results/extension/run-1 (receipt results/receipts/extension-run-1.json.gz, timeout 5400 s)",
+ "started": "2026-12-05T13:03:52Z",
+ "finished": "2026-12-05T13:07:10Z",
+ "exit_code": 0,
+ "outputs": [
+  "results/extension/run-1/extension.json",
+  "results/extension/run-1/progress.jsonl",
+  "results/extension/run-1/word_sets.json",
+  "results/extension/run-1/cohort_indices.npy",
+  "results/extension/run-1/pred_full.npy",
+  "results/extension/run-1/pred_pmi.npy",
+  "results/extension/run-1/pred_control_s0.npy",
+  "results/extension/run-1/pred_control_s1.npy",
+  "results/extension/run-1/pred_control_s2.npy",
+  "results/receipts/extension-run-1.json.gz",
+  "results/extension-run-1.log"
+ ],
+ "receipts": 1
+}

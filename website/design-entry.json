@@ -1,0 +1,9 @@
+{
+ "slug": "nli-hypothesis-cue-deletion",
+ "institution": "NYU",
+ "area": "natural language inference: annotation artifacts and hypothesis-only cue words in SNLI",
+ "accent": "#59462b",
+ "type_pairing": "Charter headings and hypothesis text / Avenir Next labels and controls / SF Mono and Menlo figures (system stacks)",
+ "archetype": "cue-sheet split: question, the paper's Table 2 result and our deletion finding with its frequency-matched control beside one saved hypothesis card with its cue words taped over, then the paper half beside our half under setting-named headings, then a hypothesis bench with case list, evidence card, arm compare and export around one five-arm accuracy dot chart, then closed disclosures",
+ "signature": "cue tape: each deleted PMI word in a real SNLI hypothesis is covered by a strip of umber tape with the word still legible through it, and the label it cues written small beneath"
+}

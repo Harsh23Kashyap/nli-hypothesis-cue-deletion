@@ -1,0 +1,577 @@
+{
+ "schema": 1,
+ "package_version": "1.0.0",
+ "claims": [
+  {
+   "id": "C1",
+   "text": "Deleting the 60 top PMI words (20 per class) from every SNLI training and test hypothesis lowered hypothesis-only test accuracy to 61.88% (4,950 of 8,000 rows); deleting 60 frequency-matched other words left it at 64.88% (5,190 of 8,000).",
+   "display_values": [
+    "60",
+    "20",
+    "61.88%",
+    "4,950",
+    "8,000",
+    "64.88%",
+    "5,190"
+   ]
+  },
+  {
+   "id": "C2",
+   "text": "The paired difference is 3.00 points, 95% bootstrap interval 2.18 to 3.75 points, which meets the protocol's sealed target of at least 2.0 points with the interval above 0.",
+   "display_values": [
+    "3.00",
+    "95%",
+    "2.18",
+    "3.75",
+    "2.0",
+    "0"
+   ]
+  },
+  {
+   "id": "C3",
+   "text": "McNemar: 637 rows correct only under the control and 397 correct only under the PMI deletion (1,034 discordant pairs, exact p = 8.3e-14).",
+   "display_values": [
+    "637",
+    "397",
+    "1,034",
+    "8.3e-14"
+   ]
+  },
+  {
+   "id": "C4",
+   "text": "With no deletion the model scored 65.36% (5,229 of 8,000) and the majority class 34.31%, so PMI deletion removes 3.5 of the 31.1 points by which the model beats the majority class.",
+   "display_values": [
+    "65.36%",
+    "5,229",
+    "8,000",
+    "34.31%",
+    "3.5",
+    "31.1"
+   ]
+  },
+  {
+   "id": "C5",
+   "text": "Two more frequency-matched control draws scored 64.98% and 64.69%, differences from the PMI arm of 3.10 points (interval 2.29 to 3.88) and 2.81 points (interval 2.05 to 3.59).",
+   "display_values": [
+    "64.98%",
+    "64.69%",
+    "3.10",
+    "2.29",
+    "3.88",
+    "2.81",
+    "2.05",
+    "3.59"
+   ]
+  },
+  {
+   "id": "C6",
+   "text": "The PMI deletion removed 3.92% of training tokens and the three controls removed 3.96%, 4.05% and 3.89%.",
+   "display_values": [
+    "3.92%",
+    "3.96%",
+    "4.05%",
+    "3.89%"
+   ]
+  },
+  {
+   "id": "C7",
+   "text": "On the 2,203 cohort rows containing a PMI word, accuracy fell 11.4 points from no deletion to PMI deletion; on the other 5,797 rows it fell 0.47 points.",
+   "display_values": [
+    "2,203",
+    "11.4",
+    "5,797",
+    "0.47"
+   ]
+  },
+  {
+   "id": "C8",
+   "text": "On the SNLI validation split (9,842 rows) the reimplemented hypothesis-only model scored 66.1% against 33.8% for the majority class; the paper's Table 2 reports 67.0% and 34.3%.",
+   "display_values": [
+    "9,842",
+    "66.1%",
+    "33.8%",
+    "2",
+    "67.0%",
+    "34.3%"
+   ]
+  },
+  {
+   "id": "C9",
+   "text": "A validator written separately from the protocol and raw data passed 41 of 41 checks and rejected 7 of 7 corrupted inputs.",
+   "display_values": [
+    "41",
+    "7"
+   ]
+  },
+  {
+   "id": "C10",
+   "text": "A clean rerun gave identical predictions on 8,000 of 8,000 rows in each of the 5 arms.",
+   "display_values": [
+    "8,000",
+    "5"
+   ]
+  },
+  {
+   "id": "C11",
+   "text": "Every model stopped at the 20-epoch SGD limit with a convergence warning; the setting was fixed before the seal and kept.",
+   "display_values": [
+    "20"
+   ]
+  },
+  {
+   "id": "C12",
+   "text": "Not run: the paper's fastText classifier, MultiNLI, and a rerun in an environment rebuilt from the lockfile.",
+   "display_values": []
+  }
+ ],
+ "accuracy": {
+  "full": 0.653625,
+  "pmi": 0.61875,
+  "control_s0": 0.64875,
+  "control_s1": 0.64975,
+  "control_s2": 0.646875
+ },
+ "majority_accuracy": 0.343125,
+ "n_test": 8000,
+ "primary": {
+  "diff": 0.03,
+  "ci95": [
+   0.02175,
+   0.0375
+  ],
+  "outcome": "supported"
+ },
+ "pmi_words": {
+  "outdoors": [
+   "entailment"
+  ],
+  "least": [
+   "entailment"
+  ],
+  "instrument": [
+   "entailment"
+  ],
+  "outside": [
+   "entailment"
+  ],
+  "animal": [
+   "entailment"
+  ],
+  "something": [
+   "entailment"
+  ],
+  "near": [
+   "entailment"
+  ],
+  "moving": [
+   "entailment"
+  ],
+  "sport": [
+   "entailment"
+  ],
+  "there": [
+   "entailment"
+  ],
+  "vehicle": [
+   "entailment"
+  ],
+  "touching": [
+   "entailment"
+  ],
+  "humans": [
+   "entailment"
+  ],
+  "wet": [
+   "entailment"
+  ],
+  "multiple": [
+   "entailment"
+  ],
+  "human": [
+   "entailment"
+  ],
+  "object": [
+   "entailment"
+  ],
+  "animals": [
+   "entailment"
+  ],
+  "than": [
+   "entailment"
+  ],
+  "instruments": [
+   "entailment"
+  ],
+  "tall": [
+   "neutral"
+  ],
+  "first": [
+   "neutral"
+  ],
+  "competition": [
+   "neutral"
+  ],
+  "winning": [
+   "neutral"
+  ],
+  "sad": [
+   "neutral"
+  ],
+  "favorite": [
+   "neutral"
+  ],
+  "vacation": [
+   "neutral"
+  ],
+  "owner": [
+   "neutral"
+  ],
+  "friends": [
+   "neutral"
+  ],
+  "friend": [
+   "neutral"
+  ],
+  "new": [
+   "neutral"
+  ],
+  "for": [
+   "neutral"
+  ],
+  "about": [
+   "neutral"
+  ],
+  "birthday": [
+   "neutral"
+  ],
+  "date": [
+   "neutral"
+  ],
+  "trying": [
+   "neutral"
+  ],
+  "just": [
+   "neutral"
+  ],
+  "because": [
+   "neutral"
+  ],
+  "brothers": [
+   "neutral"
+  ],
+  "win": [
+   "neutral"
+  ],
+  "nobody": [
+   "contradiction"
+  ],
+  "sleeping": [
+   "contradiction"
+  ],
+  "no": [
+   "contradiction"
+  ],
+  "tv": [
+   "contradiction"
+  ],
+  "cat": [
+   "contradiction"
+  ],
+  "cats": [
+   "contradiction"
+  ],
+  "alone": [
+   "contradiction"
+  ],
+  "asleep": [
+   "contradiction"
+  ],
+  "naked": [
+   "contradiction"
+  ],
+  "empty": [
+   "contradiction"
+  ],
+  "bed": [
+   "contradiction"
+  ],
+  "couch": [
+   "contradiction"
+  ],
+  "nothing": [
+   "contradiction"
+  ],
+  "eats": [
+   "contradiction"
+  ],
+  "driving": [
+   "contradiction"
+  ],
+  "television": [
+   "contradiction"
+  ],
+  "swimming": [
+   "contradiction"
+  ],
+  "only": [
+   "contradiction"
+  ],
+  "moon": [
+   "contradiction"
+  ],
+  "quietly": [
+   "contradiction"
+  ]
+ },
+ "control_words": [
+  "against",
+  "air",
+  "an",
+  "beautiful",
+  "bird",
+  "blanket",
+  "blue",
+  "both",
+  "busy",
+  "club",
+  "cold",
+  "doing",
+  "during",
+  "eat",
+  "eating",
+  "elderly",
+  "enjoying",
+  "enjoys",
+  "food",
+  "go",
+  "gym",
+  "hands",
+  "have",
+  "head",
+  "hill",
+  "its",
+  "lake",
+  "look",
+  "martial",
+  "mother",
+  "mountain",
+  "movie",
+  "music",
+  "next",
+  "officer",
+  "others",
+  "party",
+  "person",
+  "picking",
+  "pitcher",
+  "played",
+  "playing",
+  "posing",
+  "practicing",
+  "reads",
+  "relaxing",
+  "shirt",
+  "shop",
+  "sits",
+  "snowboarder",
+  "soccer",
+  "son",
+  "sweater",
+  "t",
+  "takes",
+  "team",
+  "tennis",
+  "tractor",
+  "warm",
+  "wooden"
+ ],
+ "cases": [
+  {
+   "kind": "cue lost",
+   "cohort_position": 9,
+   "premise": "A land rover is being driven across a river.",
+   "hypothesis": "A vehicle is crossing a river.",
+   "tokens": [
+    "a",
+    "vehicle",
+    "is",
+    "crossing",
+    "a",
+    "river",
+    "."
+   ],
+   "gold": "entailment",
+   "predictions": {
+    "full": "entailment",
+    "pmi": "contradiction",
+    "control_s0": "entailment",
+    "control_s1": "entailment",
+    "control_s2": "entailment"
+   }
+  },
+  {
+   "kind": "cue lost",
+   "cohort_position": 90,
+   "premise": "A woman working long hours.",
+   "hypothesis": "A woman is sleeping.",
+   "tokens": [
+    "a",
+    "woman",
+    "is",
+    "sleeping",
+    "."
+   ],
+   "gold": "contradiction",
+   "predictions": {
+    "full": "contradiction",
+    "pmi": "entailment",
+    "control_s0": "contradiction",
+    "control_s1": "contradiction",
+    "control_s2": "contradiction"
+   }
+  },
+  {
+   "kind": "cue lost",
+   "cohort_position": 95,
+   "premise": "An old woman watches a man look down at some balls on the ground.",
+   "hypothesis": "Two people are sleeping on the train.",
+   "tokens": [
+    "two",
+    "people",
+    "are",
+    "sleeping",
+    "on",
+    "the",
+    "train",
+    "."
+   ],
+   "gold": "contradiction",
+   "predictions": {
+    "full": "contradiction",
+    "pmi": "entailment",
+    "control_s0": "contradiction",
+    "control_s1": "contradiction",
+    "control_s2": "contradiction"
+   }
+  },
+  {
+   "kind": "cue lost",
+   "cohort_position": 119,
+   "premise": "A couple is eating outside at a table and he is pointing at something.",
+   "hypothesis": "People are eating at a table outside.",
+   "tokens": [
+    "people",
+    "are",
+    "eating",
+    "at",
+    "a",
+    "table",
+    "outside",
+    "."
+   ],
+   "gold": "entailment",
+   "predictions": {
+    "full": "entailment",
+    "pmi": "contradiction",
+    "control_s0": "entailment",
+    "control_s1": "entailment",
+    "control_s2": "entailment"
+   }
+  },
+  {
+   "kind": "cue gained",
+   "cohort_position": 93,
+   "premise": "Two teenage girls conversing next to lockers.",
+   "hypothesis": "Girls talking about their problems next to lockers.",
+   "tokens": [
+    "girls",
+    "talking",
+    "about",
+    "their",
+    "problems",
+    "next",
+    "to",
+    "lockers",
+    "."
+   ],
+   "gold": "neutral",
+   "predictions": {
+    "full": "contradiction",
+    "pmi": "neutral",
+    "control_s0": "contradiction",
+    "control_s1": "contradiction",
+    "control_s2": "contradiction"
+   }
+  },
+  {
+   "kind": "cue gained",
+   "cohort_position": 107,
+   "premise": "A professional swimmer spits water out after surfacing while grabbing the hand of someone helping him back to land.",
+   "hypothesis": "A person is swimming.",
+   "tokens": [
+    "a",
+    "person",
+    "is",
+    "swimming",
+    "."
+   ],
+   "gold": "entailment",
+   "predictions": {
+    "full": "contradiction",
+    "pmi": "entailment",
+    "control_s0": "contradiction",
+    "control_s1": "contradiction",
+    "control_s2": "contradiction"
+   }
+  },
+  {
+   "kind": "no cue word",
+   "cohort_position": 0,
+   "premise": "This church choir sings to the masses as they sing joyous songs from the book at a church.",
+   "hypothesis": "The church has cracks in the ceiling.",
+   "tokens": [
+    "the",
+    "church",
+    "has",
+    "cracks",
+    "in",
+    "the",
+    "ceiling",
+    "."
+   ],
+   "gold": "neutral",
+   "predictions": {
+    "full": "contradiction",
+    "pmi": "contradiction",
+    "control_s0": "contradiction",
+    "control_s1": "contradiction",
+    "control_s2": "contradiction"
+   }
+  },
+  {
+   "kind": "no cue word",
+   "cohort_position": 1,
+   "premise": "This church choir sings to the masses as they sing joyous songs from the book at a church.",
+   "hypothesis": "The church is filled with song.",
+   "tokens": [
+    "the",
+    "church",
+    "is",
+    "filled",
+    "with",
+    "song",
+    "."
+   ],
+   "gold": "entailment",
+   "predictions": {
+    "full": "neutral",
+    "pmi": "neutral",
+    "control_s0": "neutral",
+    "control_s1": "neutral",
+    "control_s2": "neutral"
+   }
+  }
+ ],
+ "data_source": "SNLI 1.0 test split, Hugging Face stanfordnlp/snli revision cdb5c3d5eed6ead6e5a341c8e56e669bb666725b, CC BY-SA 4.0",
+ "data_sha256": "a2da23ba2f50f5848e741505ccbe1e0c9dfbdeff11fb851a73d9cb766b31f1e9"
+}

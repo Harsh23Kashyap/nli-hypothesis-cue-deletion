@@ -1,0 +1,60 @@
+{
+ "n_train": 549367,
+ "n_test": 8000,
+ "top_k_per_class": 20,
+ "n_pmi_words": 60,
+ "accuracy": {
+  "full": 0.653625,
+  "pmi": 0.61875,
+  "control_s0": 0.64875,
+  "control_s1": 0.64975,
+  "control_s2": 0.646875
+ },
+ "majority": {
+  "label": 0,
+  "accuracy": 0.343125
+ },
+ "train_tokens_removed": {
+  "full": 0.0,
+  "pmi": 0.039226594691612826,
+  "control_s0": 0.03960699828401082,
+  "control_s1": 0.040543072250985523,
+  "control_s2": 0.038864420601621874
+ },
+ "primary": {
+  "name": "accuracy(control_s0) minus accuracy(pmi)",
+  "diff": 0.03,
+  "ci95": [
+   0.02175,
+   0.0375
+  ],
+  "mcnemar_control_only_correct": 637,
+  "mcnemar_pmi_only_correct": 397,
+  "mcnemar_p": 8.286957204741499e-14,
+  "discordant_pairs": 1034,
+  "outcome": "supported"
+ },
+ "secondary": {
+  "control_s1_minus_pmi": {
+   "diff": 0.031,
+   "ci95": [
+    0.022871875,
+    0.03875
+   ]
+  },
+  "control_s2_minus_pmi": {
+   "diff": 0.028125,
+   "ci95": [
+    0.0205,
+    0.035875
+   ]
+  }
+ },
+ "mechanism_check": {
+  "test_with_pmi_word": 2203,
+  "test_without_pmi_word": 5797,
+  "drop_full_to_pmi_with_word": 0.11438946890603723,
+  "drop_full_to_pmi_without_word": 0.0046575815076763845
+ },
+ "seconds": 117.5
+}
