@@ -6,6 +6,12 @@
   <meta name="color-scheme" content="light dark">
   <title>Cue words in SNLI hypotheses</title>
   <meta name="description" content="A hypothesis-only classifier on SNLI, retrained with its top cue words deleted, against a frequency-matched deletion.">
+<style>
+@media (max-width: 500px) {
+  main select { overflow: clip; }
+  main code { word-break: break-all; }
+}
+</style>
 </head>
 <body>
   <a class="skip" href="#main">Skip to content</a>
@@ -13,16 +19,16 @@
     <p class="wordmark">Cue words in SNLI hypotheses</p>
     <p class="masthead-note">An independent study of a hypothesis-only result</p>
   </header>
-  <main id="main">
+  <main id="main" tabindex="-1">
     <p id="status" role="status" aria-live="polite" aria-busy="true">Loading saved results</p>
     <div id="error" class="error" hidden>
-      <p>Couldn’t load the saved results. Check your connection and try again.</p>
+      <p>The saved cue-word comparisons didn’t load. Check your connection, then retry.</p>
       <button id="retry" type="button">Retry</button>
     </div>
     <div id="app" hidden></div>
   </main>
   <footer>
-    <p>Built by Harsh Kashyap.</p>
+    <p>Cue-word study and example viewer by Harsh Kashyap.</p>
     <p>An independent study of Annotation Artifacts in Natural Language Inference Data (Gururangan, Swayamdipta, Levy, Schwartz, Bowman and Smith); not affiliated with or endorsed by its authors.</p>
   </footer>
   <script type="module" src="/src/main.ts"></script>
