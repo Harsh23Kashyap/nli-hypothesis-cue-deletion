@@ -1,5 +1,8 @@
 # Hypothesis-only SNLI without its top PMI words
 
+[Open the study and case explorer](https://harsh23kashyap.github.io/nli-hypothesis-cue-deletion/)
+
+
 An independent study of "Annotation Artifacts in Natural Language Inference Data" (Gururangan, Swayamdipta, Levy, Schwartz, Bowman and Smith, NAACL 2018, arXiv 1803.02324). The paper showed that a classifier reading only the hypothesis of an SNLI pair, never the premise, scores 67.0% on the test split against 34.3% for the majority class, and listed the words most tied to each label by PMI.
 
 ## Question

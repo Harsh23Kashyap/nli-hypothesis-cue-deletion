@@ -100,7 +100,7 @@ function render(data: Study): void {
   app.innerHTML = `
   <section class="first" aria-labelledby="q">
     <div class="first-text">
-      <h1 id="q">How much of a hypothesis-only SNLI score rests on a few words annotators reused?</h1>
+      <h1 id="q">How much can an SNLI classifier learn from annotation cues?</h1>
       <h2 class="setting">The paper: SNLI test split, hypothesis only</h2>
       <p>A fastText classifier that never sees the premise scored ${esc(f("C8", 4))} on SNLI, against ${esc(f("C8", 5))} for the majority class (Table 2 of Gururangan et al.).</p>
       <h2 class="setting">Our study: a fixed cohort of ${esc(f("C1", 4))} SNLI test rows, retrained without cue words</h2>
